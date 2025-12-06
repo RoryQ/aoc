@@ -1,0 +1,9 @@
+### Janet template
+# Compiled binaries
+build/
+
+# Dependency directory
+jpm_tree/
+
+# don't check in inputs
+input
