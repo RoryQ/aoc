@@ -34,11 +34,11 @@
 (defn move
     [position vector]
     (let [[direction magnitude] vector
-          new-pos (case direction
+          raw-position (case direction
                     :L (- position magnitude)
                     :R (+ position magnitude)
                     position)]
-      (mod new-pos 100))
+      (mod raw-position 100))
 )
 
 
